@@ -1,0 +1,27 @@
+# ── Secrets. Never commit these. ────────────────────────────────────────────
+.env
+data/gmail_credentials.json
+data/gmail_token.json
+
+# Playwright's persistent profile — holds live ATS session cookies.
+data/browser/
+
+# ── Local state ─────────────────────────────────────────────────────────────
+data/jobs.db
+data/.last_verify
+data/contacts.csv
+logs/
+out/
+
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+
+# ── Personal identity. Templates ship as profile/*.example.* instead. ───────
+profile/profile.json
+profile/answers.json
+profile/resume.md
+profile/resume.pdf

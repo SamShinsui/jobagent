@@ -1,0 +1,14 @@
+# Core — needed for cover letters and cold emails
+anthropic>=0.116.0
+
+# TLS trust store — python.org builds on macOS ship without a populated one.
+certifi>=2024.0.0
+
+# Optional — only needed for `jobagent apply` (form autofill).
+# After installing: python3 -m playwright install chromium
+playwright>=1.40.0
+
+# Optional — only needed for `jobagent drafts` / Gmail integration.
+# Sourcing and scoring work without these.
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.2.0

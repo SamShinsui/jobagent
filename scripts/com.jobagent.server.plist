@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.jobagent.server</string>
+
+  <!-- Keeps the queue at http://127.0.0.1:8765 always available so marking a
+       job applied writes straight to the database. Loopback only. -->
+  <key>ProgramArguments</key>
+  <array>
+    <string>__PYTHON__</string>
+    <string>-m</string>
+    <string>jobagent.cli</string>
+    <string>serve</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>__JOBAGENT_DIR__</string>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>__JOBAGENT_DIR__/logs/server.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>__JOBAGENT_DIR__/logs/server.err.log</string>
+</dict>
+</plist>
